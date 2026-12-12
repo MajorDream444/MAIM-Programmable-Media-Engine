@@ -75,6 +75,7 @@ Rules:
 - reserve frames for breathing room
 - synchronize major transitions and impacts to musical structure
 - use generative footage only when a needed human or environmental shot cannot be sourced conventionally
+- exception: animated series and host-explainers featuring an animated Major follow [`docs/FOUNDER_AVATAR_POLICY.md`](../docs/FOUNDER_AVATAR_POLICY.md)
 
 ## 6. Human Imaging
 
