@@ -19,3 +19,8 @@ renders/
 .env
 .env.*
 !.env.example
+
+# reanimate evidence: keep only the spec (reference frames come from other creators)
+.reanimate/**
+!.reanimate/*/
+!.reanimate/*/spec.md
